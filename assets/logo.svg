@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" role="img" aria-label="Doctor Burger Academia Gastronómica" aria-labelledby="db-logo-title db-logo-desc">
+  <title id="db-logo-title">Doctor Burger Academia Gastronómica</title>
+  <desc id="db-logo-desc">Sello editorial renovado con llama central, tenedor trinchante y espátula cruzados y tipografía Doctor Burger.</desc>
+  <g fill="none" stroke="none">
+    <!-- Llama superior centrada en x=180 -->
+    <path fill="#9a2b1d" d="M181 10c-5 10-16 18-16 32 0 10 7 18 16 18s16-8 16-18c0-7-3-12-7-17-1 5-4 8-7 9 3-8 2-16-2-24zm-1 25c3 4 5 7 5 11 0 4-2 7-5 7s-5-3-5-7c0-5 2-8 5-11z"/>
+    <!-- Tenedor trinchante (arriba-izq a abajo-der) -->
+    <g fill="#311d12">
+      <path d="M128 32l4-2 12 20c2 3 5 4 7 2l-11-21 4-2 13 24c2 4 1 8-2 10l3 5-5 3-3-5c-4 1-8 0-10-4L128 32z"/>
+      <path d="M200 144l10-6 13 21c2 4 1 9-3 11-4 2-9 1-11-3l-9-23z"/>
+      <line x1="158" y1="68" x2="205" y2="146" stroke="#311d12" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- Espátula (arriba-der a abajo-izq) -->
+    <g fill="#311d12">
+      <path d="M216 26l22 13-14 23c-2 3-6 4-9 2l-13-8c-3-2-4-6-2-9l16-21zm1 8l-9 15 3 2 9-15-3-2zm7 4l-9 15 3 2 9-15-3-2z"/>
+      <path d="M160 144l-10-6-13 21c-2 4-1 9 3 11 4 2 9 1 11-3l9-23z"/>
+      <line x1="202" y1="68" x2="155" y2="146" stroke="#311d12" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- Banda central holgada sin 1958-2022 -->
+    <rect x="14" y="72" width="332" height="46" fill="#f8f1e3"/>
+    <line x1="14" y1="72" x2="346" y2="72" stroke="#311d12" stroke-width="2.2"/>
+    <line x1="14" y1="118" x2="346" y2="118" stroke="#311d12" stroke-width="2.2"/>
+    <text x="180" y="103" text-anchor="middle" fill="#311d12" font-family="Besley, Georgia, serif" font-weight="900" font-size="22.5" letter-spacing="2.6">DOCTOR BURGER</text>
+    <text x="180" y="191" text-anchor="middle" fill="#9a2b1d" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="10.5" letter-spacing="2.1">ACADEMIA GASTRONÓMICA · 2027</text>
+  </g>
+</svg>
